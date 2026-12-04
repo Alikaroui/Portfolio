@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Karoui | Liste de tâches</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <a href="../index.html" class="logo">Ali Karoui</a>
+    <nav>
+      <a href="../index.html">Accueil</a>
+      <a href="../competences.html">Compétences &amp; Parcours</a>
+      <a href="../realisations.html" class="active">Réalisations</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Liste de tâches</h1>
+    <p>Ajoute, coche et supprime tes tâches. Elles sont conservées dans ton navigateur, même si tu fermes la page.</p>
+
+    <section class="outil">
+      <h2>Ma liste de tâches</h2>
+      <form id="form-todo" class="ligne-form">
+        <label for="nouvelle-tache" class="cache">Nouvelle tâche</label>
+        <input type="text" id="nouvelle-tache" placeholder="Ex : réviser le cours de JavaScript" maxlength="80">
+        <button type="submit" class="btn">Ajouter</button>
+      </form>
+      <p class="erreur" id="erreur-tache"></p>
+      <ul class="liste-taches" id="liste-taches"></ul>
+      <p id="compteur"></p>
+    </section>
+
+    <p><a href="../realisations.html">← Retour aux réalisations</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Ali Karoui</p>
+    <a href="https://www.linkedin.com/in/karoui-ali-633a20301/">LinkedIn</a>
+    <a href="#">Retour en haut</a>
+  </footer>
+
+  <script src="../js/script.js"></script>
+  <script src="../js/todo.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Karoui | Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Ali Karoui</a>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="competences.html">Compétences &amp; Parcours</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact</h1>
+
+    <section id="formulaire">
+      <h2>Écris-moi</h2>
+      <form id="form-contact" novalidate>
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom">
+          <span class="erreur" id="erreur-nom"></span>
+        </div>
+        <div class="champ">
+          <label for="prenom">Prénom</label>
+          <input type="text" id="prenom" name="prenom">
+          <span class="erreur" id="erreur-prenom"></span>
+        </div>
+        <div class="champ">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email">
+          <span class="erreur" id="erreur-email"></span>
+        </div>
+        <div class="champ">
+          <label for="objet">Objet</label>
+          <select id="objet" name="objet">
+            <option value="">-- Choisir un objet --</option>
+            <option value="stage">Proposition de stage</option>
+            <option value="projet">Projet</option>
+            <option value="freelance">Mission freelance</option>
+            <option value="autre">Autre</option>
+          </select>
+          <span class="erreur" id="erreur-objet"></span>
+        </div>
+        <div class="champ">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6"></textarea>
+          <span class="erreur" id="erreur-message"></span>
+        </div>
+        <button type="submit" class="btn">Envoyer</button>
+        <p class="confirmation" id="confirmation"></p>
+      </form>
+    </section>
+
+    <section id="coordonnees">
+      <h2>Mes coordonnées</h2>
+      <ul class="coordonnees">
+        <li><strong>Email :</strong> <a href="mailto:alikaroui903@gmail.com">alikaroui903@gmail.com</a></li>
+        <li><strong>Ville :</strong> Mahdia, Tunisie</li>
+        <li><strong>LinkedIn :</strong> <a href="https://www.linkedin.com/in/karoui-ali-633a20301/">Ali Karoui</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Ali Karoui</p>
+    <a href="https://www.linkedin.com/in/karoui-ali-633a20301/">LinkedIn</a>
+    <a href="#">Retour en haut</a>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

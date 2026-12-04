@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Karoui | Vérificateur de mot de passe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <a href="../index.html" class="logo">Ali Karoui</a>
+    <nav>
+      <a href="../index.html">Accueil</a>
+      <a href="../competences.html">Compétences &amp; Parcours</a>
+      <a href="../realisations.html" class="active">Réalisations</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Vérificateur de mot de passe</h1>
+    <p>Tape un mot de passe pour voir sa force en direct. Rien n'est envoyé : tout reste dans ton navigateur.</p>
+
+    <section class="outil">
+      <h2>Teste ton mot de passe</h2>
+      <label for="mdp">Mot de passe</label>
+      <input type="password" id="mdp" autocomplete="off">
+      <label class="case"><input type="checkbox" id="afficher"> Afficher le mot de passe</label>
+
+      <div class="force-barre"><div class="force-niveau force-0" id="force-niveau"></div></div>
+      <p class="force-texte" id="force-texte">Saisis un mot de passe.</p>
+
+      <h3>Critères</h3>
+      <ul class="criteres">
+        <li id="c-longueur">Au moins 8 caractères</li>
+        <li id="c-minuscule">Une lettre minuscule</li>
+        <li id="c-majuscule">Une lettre majuscule</li>
+        <li id="c-chiffre">Un chiffre</li>
+        <li id="c-symbole">Un symbole (! # $ % ...)</li>
+        <li id="c-long12">12 caractères ou plus (bonus)</li>
+      </ul>
+    </section>
+
+    <p><a href="../realisations.html">← Retour aux réalisations</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Ali Karoui</p>
+    <a href="https://www.linkedin.com/in/karoui-ali-633a20301/">LinkedIn</a>
+    <a href="#">Retour en haut</a>
+  </footer>
+
+  <script src="../js/script.js"></script>
+  <script src="../js/verificateur.js"></script>
+</body>
+</html>
